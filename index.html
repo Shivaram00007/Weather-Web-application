@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weather Application</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- Header -->
+    <header class="header">
+      <h1>Weather App</h1>
+      <button id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    </header>
+
+    <!-- Search Section -->
+    <section class="search-box">
+      <input
+        type="text" id="city" placeholder="Enter city name"autocomplete="off"/>
+      <button onclick="getWeather()">Search</button>
+    </section>
+
+    <!-- Weather Information Card -->
+    <section class="weather-card">
+
+      <!-- Loader -->
+      <div id="loader" class="loader hidden"></div>
+
+      <!-- Weather Icon -->
+      <img id="icon" src="https://thumbs.dreamstime.com/b/sun-cloud-rain-icon-modern-weather-flat-vector-symbols-140138628.jpg" alt="Weather icon" />
+
+      <!-- City Name -->
+      <h2 id="city-name">--</h2>
+
+      <!-- Temperature -->
+      <p class="temp">
+        <span id="temp">--</span>
+      </p>
+
+      <!-- Additional Details -->
+      <div class="details">
+        <p>Humidity: <span id="humidity">--</span></p>
+        <p>Wind Speed: <span id="wind">--</span></p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
